@@ -11,6 +11,7 @@
 Полное руководство по установке:
 
 - [Русский](docs/ru_RU.md)
+- [English](docs/en_GB.md) (AI translated)
 
 ---
 
